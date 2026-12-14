@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 — 2026-12-14
+
+- Support Python 3.11 through 3.15. Python 3.10 is no longer supported.
+
 ## 0.2.0 — 2026-08-31
 
 - Stream renderable server-sent events from the Lite, Flask, and Django hosts.
