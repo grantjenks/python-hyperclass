@@ -3,7 +3,7 @@ name = "hyperclass"
 version = "0.3.0"
 description = "Build interactive web applications as Python class hierarchies."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 authors = [
     { name = "Grant Jenks" },
 ]

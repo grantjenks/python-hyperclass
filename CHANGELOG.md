@@ -2,7 +2,7 @@
 
 ## 0.3.0 — 2026-12-14
 
-- Support Python 3.11 through 3.15. Python 3.10 is no longer supported.
+- Test Python 3.11 through 3.15 in CI. Python 3.10 remains installable.
 
 ## 0.2.0 — 2026-08-31
 
