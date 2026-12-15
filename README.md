@@ -17,6 +17,8 @@ pip install hyperclass
 # or: pip install "hyperclass[django]"
 ~~~
 
+[Read the Hyperclass guide](https://grantjenks.com/docs/hyperclass/).
+
 ## Sixty-second tour
 
 ~~~python
@@ -522,6 +524,16 @@ uvx nox -s browser
 
 Playwright is used only by that development session and is not a Hyperclass
 runtime dependency.
+
+Build the guide and run its examples with Sphinx and GJTheme:
+
+~~~console
+uvx --python 3.13 nox -s docs
+python -m http.server --bind 127.0.0.1 --directory docs/_build/html
+~~~
+
+Open <http://127.0.0.1:8000/>. The website serves the contents of
+`docs/_build/html/` under `/docs/hyperclass/`, separately from PyPI.
 
 ## Status
 

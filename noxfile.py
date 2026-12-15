@@ -17,3 +17,20 @@ def browser(session):
         "--browser=chromium",
         "--tracing=retain-on-failure",
     )
+
+
+@nox.session
+def docs(session):
+    session.install("sphinx==8.2.3", "gjtheme==1.1.0")
+    for builder in ("doctest", "html"):
+        session.run(
+            "sphinx-build",
+            "-E",
+            "-W",
+            "-b",
+            builder,
+            "-d",
+            f"docs/_build/trees-{builder}",
+            "docs",
+            f"docs/_build/{builder}",
+        )

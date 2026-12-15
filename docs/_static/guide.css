@@ -1,0 +1,3 @@
+/* Keep the Sphinx index within the article on narrow screens. */
+.genindextable td { display: block; min-width: 100%; }
+.genindextable ul { margin-block: 0; }

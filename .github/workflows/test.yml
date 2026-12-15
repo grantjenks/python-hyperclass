@@ -33,6 +33,10 @@ jobs:
       - name: Run tests
         run: uvx --python "$(command -v python)" nox -s tests
 
+      - name: Test documentation examples and build the guide
+        if: matrix.python-version == '3.13'
+        run: uvx --python "$(command -v python)" nox -s docs
+
   browser:
     name: Browser
     runs-on: ubuntu-latest

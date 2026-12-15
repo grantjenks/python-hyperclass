@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 — 2026-12-14
+
+- Add the [Hyperclass guide](https://grantjenks.com/docs/hyperclass/) with
+  tested examples of components, routing, forms, hosts and streaming.
+
 ## 0.2.1 — 2026-12-14
 
 - Test Python 3.11 through 3.15 in CI. Python 3.10 remains installable.

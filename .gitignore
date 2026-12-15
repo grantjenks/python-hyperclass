@@ -2,6 +2,7 @@ __pycache__/
 *.py[codz]
 *.so
 build/
+docs/_build/
 dist/
 bookmarks.db
 *.egg-info/
