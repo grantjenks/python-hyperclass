@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-14
+
+- Test Python 3.11 through 3.15 in CI. Python 3.10 remains installable.
+
 ## 0.2.0 — 2026-08-31
 
 - Stream renderable server-sent events from the Lite, Flask, and Django hosts.
