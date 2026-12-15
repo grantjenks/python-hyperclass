@@ -64,7 +64,7 @@ from .lite import (
 from .wsgi import delete as delete_route
 from .streaming import EventStream, SSEEvent, event, stream
 
-__version__ = "0.2.2"
+__version__ = "0.2.3"
 
 hidden = "hidden"
 submit = "submit"
